@@ -126,6 +126,14 @@ h2 {
 
 .overlay.hidden { display: none; }
 
+#share-score.hidden { display: none; }
+
+#share-score {
+  margin-top: 4px;
+  padding: 7px 14px;
+  font-size: 12px;
+}
+
 #overlay-title {
   margin: 0;
   font-size: 24px;
