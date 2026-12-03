@@ -1,4 +1,4 @@
-/* A small, dependency-free Tetris. */
+/* A small, dependency-free Block Fall. */
 (() => {
   'use strict';
 
@@ -466,7 +466,7 @@
 
   el.shareScore.addEventListener('click', (e) => {
     e.stopPropagation();
-    navigator.clipboard.writeText(`I scored ${score} points in Tetris!`);
+    navigator.clipboard.writeText(`I scored ${score} points in Block Fall!`);
     el.shareScore.textContent = 'Copied!';
     setTimeout(() => { el.shareScore.textContent = 'Share score'; }, 1500);
   });

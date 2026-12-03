@@ -1,6 +1,6 @@
-# Tetris
+# Block Fall
 
-A small browser Tetris. Play it here: https://ishaan-lal.github.io/simple-game/
+A small browser Block Fall. Play it here: https://ishaan-lal.github.io/simple-game/
 
 ## Play
 
